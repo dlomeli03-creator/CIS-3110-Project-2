@@ -1,0 +1,31 @@
+body {
+  background-color: #001F3F;
+  color: #f8f9fa;
+}
+
+.navbar, footer {
+  background-color: #000814;
+}
+
+.navbar-brand, .nav-link {
+  color: #f8f9fa !important;
+}
+
+.nav-link:hover {
+  color: #70D6FF !important;
+}
+
+.card {
+  background-color: #001F3F;
+  border: 1px solid #1ABC9C;
+  color: #f8f9fa;
+}
+
+.chart-card {
+  padding: 16px;
+}
+
+.chart-title {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
